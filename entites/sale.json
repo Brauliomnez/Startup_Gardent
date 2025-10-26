@@ -1,0 +1,56 @@
+{
+  "name": "Sale",
+  "type": "object",
+  "properties": {
+    "product_id": {
+      "type": "string",
+      "description": "Product being sold"
+    },
+    "product_name": {
+      "type": "string",
+      "description": "Product name for reference"
+    },
+    "quantity": {
+      "type": "number",
+      "description": "Quantity sold"
+    },
+    "sale_price": {
+      "type": "number",
+      "description": "Price per unit at time of sale"
+    },
+    "cost_price": {
+      "type": "number",
+      "description": "Cost per unit at time of sale"
+    },
+    "total_amount": {
+      "type": "number",
+      "description": "Total sale amount"
+    },
+    "profit": {
+      "type": "number",
+      "description": "Profit from this sale"
+    },
+    "customer_id": {
+      "type": "string",
+      "description": "Optional customer reference"
+    },
+    "customer_name": {
+      "type": "string",
+      "description": "Customer name for reference"
+    },
+    "sale_date": {
+      "type": "string",
+      "format": "date-time",
+      "description": "When the sale happened"
+    }
+  },
+  "required": [
+    "product_id",
+    "product_name",
+    "quantity",
+    "sale_price",
+    "total_amount",
+    "profit",
+    "sale_date"
+  ]
+}

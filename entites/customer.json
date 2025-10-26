@@ -1,0 +1,31 @@
+{
+  "name": "Customer",
+  "type": "object",
+  "properties": {
+    "name": {
+      "type": "string",
+      "description": "Customer name"
+    },
+    "phone": {
+      "type": "string",
+      "description": "Phone number"
+    },
+    "email": {
+      "type": "string",
+      "description": "Email address"
+    },
+    "total_purchases": {
+      "type": "number",
+      "default": 0,
+      "description": "Total amount purchased"
+    },
+    "purchase_count": {
+      "type": "number",
+      "default": 0,
+      "description": "Number of purchases"
+    }
+  },
+  "required": [
+    "name"
+  ]
+}

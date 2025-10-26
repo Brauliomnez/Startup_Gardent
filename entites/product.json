@@ -1,0 +1,46 @@
+{
+  "name": "Product",
+  "type": "object",
+  "properties": {
+    "name": {
+      "type": "string",
+      "description": "Product name"
+    },
+    "category": {
+      "type": "string",
+      "enum": [
+        "product",
+        "food"
+      ],
+      "default": "product",
+      "description": "Product or Food"
+    },
+    "price": {
+      "type": "number",
+      "description": "Selling price"
+    },
+    "cost_price": {
+      "type": "number",
+      "description": "Cost to make or buy the product"
+    },
+    "quantity": {
+      "type": "number",
+      "default": 0,
+      "description": "Current stock quantity"
+    },
+    "low_stock_threshold": {
+      "type": "number",
+      "default": 5,
+      "description": "Alert when stock falls below this number"
+    },
+    "photo_url": {
+      "type": "string",
+      "description": "Product photo URL"
+    }
+  },
+  "required": [
+    "name",
+    "category",
+    "price"
+  ]
+}
